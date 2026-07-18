@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | Roblox Game Bookmarker</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Inter, Arial, sans-serif;
+    background:
+        radial-gradient(circle at top, #1b2a4a, #080810 60%);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Animated background */
+#particles {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.particle {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: white;
+    border-radius: 50%;
+    opacity: .35;
+    animation: float linear infinite;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh);
+    }
+    to {
+        transform: translateY(-10vh);
+    }
+}
+
+.container {
+    max-width: 950px;
+    margin: 70px auto;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+    animation: fadeDown 1s ease;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: 800;
+    background: linear-gradient(90deg,#00aaff,#8b5cff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #b7bfd8;
+}
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 22px;
+
+    transform: translateY(40px);
+    opacity: 0;
+    transition: .8s ease;
+}
+
+.card.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0,170,255,.5);
+}
+
+h2 {
+    color: #4db8ff;
+    margin-top: 0;
+}
+
+p, li {
+    color: #d5dcf2;
+    line-height: 1.7;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.footer {
+    text-align:center;
+    color:#8b94ad;
+    margin-top:40px;
+}
+
+/* Button */
+.back {
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    border-radius:50px;
+    background:linear-gradient(90deg,#008cff,#7b5cff);
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.back:hover {
+    transform:scale(1.05);
+}
+
+
+@keyframes fadeDown {
+    from {
+        opacity:0;
+        transform:translateY(-40px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div class="container">
+
+<section class="hero">
+<h1>Privacy Policy</h1>
+<p>Roblox Game Bookmarker Extension</p>
+<p>Last Updated: July 18, 2026</p>
+</section>
+
+
+<div class="card">
+<h2>Overview</h2>
+<p>
+Roblox Game Bookmarker helps users save, organize, and manage Roblox games.
+This privacy policy explains how information is handled while using the extension.
+</p>
+</div>
+
+
+<div class="card">
+<h2>Information We Collect</h2>
+
+<ul>
+<li>Saved Roblox game bookmarks</li>
+<li>Folders, tags, and notes created by the user</li>
+<li>Extension settings and preferences</li>
+<li>Authentication information required for Roblox API features</li>
+</ul>
+
+</div>
+
+
+<div class="card">
+<h2>Authentication & Cookies</h2>
+
+<p>
+The extension may access Roblox authentication cookies only when required
+to verify the user's Roblox session and provide authenticated features.
+Authentication information is used only for extension functionality and is
+never sold, shared, or used for advertising.
+</p>
+
+</div>
+
+
+<div class="card">
+<h2>Storage</h2>
+
+<p>
+Bookmark data and preferences are stored using Chrome storage APIs.
+Only information necessary for the extension's features is saved.
+</p>
+
+</div>
+
+
+<div class="card">
+<h2>Third Party Services</h2>
+
+<p>
+The extension only communicates with services required to provide its features.
+No user information is sold, rented, or transferred to third parties.
+</p>
+
+</div>
+
+
+<div class="card">
+<h2>Security</h2>
+
+<p>
+Reasonable security practices are used to protect stored information.
+Users should always protect their Roblox account and avoid sharing account access.
+</p>
+
+</div>
+
+
+<div class="card">
+<h2>Contact</h2>
+
+<p>
+If you have questions about this privacy policy, contact the extension developer.
+</p>
+
+</div>
+
+
+<div class="footer">
+© 2026 Roblox Game Bookmarker
+</div>
+
+</div>
+
+
+<script>
+
+// Create animated particles
+const particleBox = document.getElementById("particles");
+
+for(let i = 0; i < 60; i++){
+
+    const p = document.createElement("div");
+
+    p.className = "particle";
+
+    p.style.left = Math.random()*100 + "%";
+    p.style.animationDuration = (5 + Math.random()*10) + "s";
+    p.style.animationDelay = Math.random()*5 + "s";
+
+    particleBox.appendChild(p);
+}
+
+
+// Scroll reveal cards
+const cards = document.querySelectorAll(".card");
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+
+    });
+
+},{
+    threshold:.15
+});
+
+
+cards.forEach(card => observer.observe(card));
+
+</script>
+
+</body>
+</html>
